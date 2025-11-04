@@ -1,0 +1,5 @@
+{
+  "name": "File to Podcast Generator",
+  "description": "An application that transforms uploaded text files into a listenable podcast using Gemini's Text-to-Speech capabilities. Upload your files, generate audio, and listen to your custom playlist.",
+  "requestFramePermissions": []
+}
